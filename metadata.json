@@ -1,0 +1,5 @@
+{
+  "name": "VRM 3D Character Editor",
+  "description": "An interactive 3D character editor and viewer for .vrm files created with tools like VRoid Studio. Load your character, adjust facial expressions, apply poses, and customize the scene in real-time.",
+  "requestFramePermissions": []
+}
